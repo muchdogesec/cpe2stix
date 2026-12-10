@@ -209,10 +209,6 @@ I STRONGLY recommend you [use cxe2stix_helper to perform the backfill](https://g
 * [NVD CPE Overview](https://nvd.nist.gov/products)
 * [NVD CVE API](https://nvd.nist.gov/developers/products)
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
